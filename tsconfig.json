@@ -18,12 +18,16 @@
         "name": "next"
       }
     ],
+"baseUrl": ".",
+
     "paths": {
-      "@/*": ["./*"]
+      "@/*": ["./interpolation-studio-pro/src/*"]
     }
   },
-  "include": [
+"include": [
     "next-env.d.ts",
+    "app/**/*",
+    "interpolation-studio-pro/src/**/*",
     "**/*.ts",
     "**/*.tsx",
     ".next/types/**/*.ts",

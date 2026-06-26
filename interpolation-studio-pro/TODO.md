@@ -1,0 +1,13 @@
+- [x] Add interpolation dependencies already added (verify install)
+- [x] Create interpolation math core modules (TypeScript): linear, Lagrange, Newton forward/backward, divided difference, polynomial (least-degree), cubic spline (natural)
+- [x] Create domain/types and shared helpers (finite differences, polynomial evaluation, validation)
+- [ ] Create UI components: glassmorphism layout, data input (manual + CSV), algorithm selector
+- [ ] Integrate Plotly.js chart rendering + PNG export
+- [ ] Integrate MathJax formula rendering
+- [ ] Implement interpolation comparison + error metrics (MAE/RMSE)
+- [ ] Implement dark/light mode toggle (localStorage) and Framer Motion animations
+- [ ] Replace app/page.tsx with full “Interpolation Studio Pro” workbench
+- [ ] Update app/layout.tsx metadata/title
+- [ ] Update globals.css for glass + theme
+- [ ] Run lint/build and smoke test in browser
+
